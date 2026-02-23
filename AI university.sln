@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleLinearClassifier", "AI university\SimpleLinearClassifier.csproj", "{F12176C2-4900-49D5-ACBB-CCC0418A09F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Perceptron", "Perceptron\Perceptron.csproj", "{B73C6F83-2F79-4B65-9604-525E71EDF0E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test", "Test\Test.csproj", "{252C01FD-7D6C-483D-B013-A961CA56E980}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultilayerNetwork", "MultilayerNetwork\MultilayerNetwork.csproj", "{76BFF5D1-374D-4E4C-8754-F471A4E4DE25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cluster Analysis", "Cluster Analysis\Cluster Analysis.csproj", "{05AC7713-8EBF-4DFC-8E08-294C264701DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ISODATA", "ISODATA\ISODATA.csproj", "{8A04B82F-4B3F-47D0-8187-6197677DEB45}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F12176C2-4900-49D5-ACBB-CCC0418A09F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F12176C2-4900-49D5-ACBB-CCC0418A09F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F12176C2-4900-49D5-ACBB-CCC0418A09F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F12176C2-4900-49D5-ACBB-CCC0418A09F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B73C6F83-2F79-4B65-9604-525E71EDF0E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B73C6F83-2F79-4B65-9604-525E71EDF0E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B73C6F83-2F79-4B65-9604-525E71EDF0E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B73C6F83-2F79-4B65-9604-525E71EDF0E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{252C01FD-7D6C-483D-B013-A961CA56E980}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{252C01FD-7D6C-483D-B013-A961CA56E980}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{252C01FD-7D6C-483D-B013-A961CA56E980}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{252C01FD-7D6C-483D-B013-A961CA56E980}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76BFF5D1-374D-4E4C-8754-F471A4E4DE25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76BFF5D1-374D-4E4C-8754-F471A4E4DE25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76BFF5D1-374D-4E4C-8754-F471A4E4DE25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76BFF5D1-374D-4E4C-8754-F471A4E4DE25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05AC7713-8EBF-4DFC-8E08-294C264701DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05AC7713-8EBF-4DFC-8E08-294C264701DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05AC7713-8EBF-4DFC-8E08-294C264701DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05AC7713-8EBF-4DFC-8E08-294C264701DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A04B82F-4B3F-47D0-8187-6197677DEB45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A04B82F-4B3F-47D0-8187-6197677DEB45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A04B82F-4B3F-47D0-8187-6197677DEB45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A04B82F-4B3F-47D0-8187-6197677DEB45}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
